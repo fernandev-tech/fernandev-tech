@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Fernando B Sebastião 👋
 
-<!--
-**fernandev-tech/fernandev-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Developer | Technology Student
 
-Here are some ideas to get you started:
+I'm currently focused on web development, building websites and web applications while continuously improving my software development skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+I'm a technology student with a strong interest in programming and software development.
+
+I enjoy exploring new technologies, solving problems and turning ideas into practical projects. I believe that the best way to learn is by building, experimenting and understanding how things work.
+
+I'm always looking for opportunities to grow, challenge myself and become a better developer.
+
+
+## 🛠️ Technologies & Tools
+
+**Languages**
+
+![Languages](https://skillicons.dev/icons?i=js,ts&theme=dark)
+
+**Frontend**
+
+![Frontend](https://skillicons.dev/icons?i=html,css,react,tailwind&theme=dark)
+
+**Frameworks**
+
+![Frameworks](https://skillicons.dev/icons?i=nextjs&theme=dark)
+
+**Backend**
+
+![Backend](https://skillicons.dev/icons?i=nodejs,express&theme=dark)
+
+**Database**
+
+![Database](https://skillicons.dev/icons?i=mysql&theme=dark)
+
+**Tools**
+
+![Tools](https://skillicons.dev/icons?i=git,github,vscode&theme=dark)
