@@ -4,7 +4,7 @@
 
 I'm currently focused on web development, building websites and web applications while continuously improving my software development skills.
 
-## 👨‍💻 About Me
+## About Me
 
 I'm a technology student with a strong interest in programming and software development.
 
@@ -13,7 +13,7 @@ I enjoy exploring new technologies, solving problems and turning ideas into prac
 I'm always looking for opportunities to grow, challenge myself and become a better developer.
 
 
-## 🛠️ Technologies & Tools
+## Technologies & Tools
 
 **Languages**
 
